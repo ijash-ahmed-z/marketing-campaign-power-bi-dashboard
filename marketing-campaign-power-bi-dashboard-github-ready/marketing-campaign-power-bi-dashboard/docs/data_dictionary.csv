@@ -1,0 +1,20 @@
+TableName,ColumnName,DataType
+Marketing Campaign Data,Campaign Name,string
+Marketing Campaign Data,Type,string
+Marketing Campaign Data,Average Spend,Float64
+Marketing Campaign Data,Average ROI,Float64
+Marketing Campaign Data,Total Campaigns,Int64
+Marketing Campaign Performence,Campaign ID,Int64
+Marketing Campaign Performence,Campaign Name,string
+Marketing Campaign Performence,Region,string
+Marketing Campaign Performence,Industry,string
+Marketing Campaign Performence,Spend,Float64
+Marketing Campaign Performence,Impressions,Int64
+Marketing Campaign Performence,Clicks,Int64
+Marketing Campaign Performence,Conversions,Int64
+Marketing Campaign Performence,Revenue,Float64
+Marketing Campaign Performence,ROI,Float64
+Region Performance,Region,string
+Region Performance,Total Spend,Float64
+Region Performance,Total Revenue,Float64
+Region Performance,Average ROI,Float64
